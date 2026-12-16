@@ -4,11 +4,11 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite --port=3000 --host=0.0.0.0",
-    "build": "vite build && node scripts/flatten.js",
-    "preview": "vite preview",
-    "clean": "rm -rf dist",
-    "lint": "tsc --noEmit"
+    "dev": "vite dist --port=3000 --host 127.0.0.1",
+    "build": "node source/build.mjs && node source/verify.mjs",
+    "preview": "vite dist --port=4173 --host 127.0.0.1",
+    "test": "node source/verify.mjs",
+    "lint": "node --check dist/main.js && node --check source/build.mjs && node --check source/content.mjs"
   },
   "dependencies": {
     "@google/genai": "^1.29.0",

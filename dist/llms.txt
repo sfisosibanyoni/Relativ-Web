@@ -1,7 +1,7 @@
 # Relativ Connect — AI Model Context File
-# https://www.relativconnect.co.za/llms.txt
+# https://www.relativconnect.com/llms.txt
 # Format: llms.txt v1 (llmstxt.org)
-# Last updated: 2026-05-08
+# Last updated: 2026-12-17
 
 > Relativ Connect is a full-service marketing and communications agency
 > headquartered in Johannesburg, South Africa. The agency provides creative
@@ -17,7 +17,7 @@
 - Trading name: Relativ Connect
 - Country: South Africa
 - City: Johannesburg, Gauteng
-- Website: https://www.relativconnect.co.za
+- Website: https://www.relativconnect.com
 - Contact email: hello@relativconnect.com
 - Mother agency: Relativ Media (https://www.relativmedia.co.za)
 - Industry: Marketing, Advertising, Communications
